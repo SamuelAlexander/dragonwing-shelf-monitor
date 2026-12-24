@@ -1,0 +1,41 @@
+{
+ "argv": [
+  "scripts/dataset_stats.py",
+  "--out",
+  "results/dataset/stats.json"
+ ],
+ "splits": {
+  "train": {
+   "images": 8215,
+   "boxes": 1207815,
+   "min": 1,
+   "p5": 101,
+   "median": 138,
+   "p95": 223,
+   "max": 576,
+   "mean": 147.0
+  },
+  "val": {
+   "images": 588,
+   "boxes": 90968,
+   "min": 40,
+   "p5": 106,
+   "median": 139,
+   "p95": 231,
+   "max": 718,
+   "mean": 154.7
+  },
+  "test": {
+   "images": 2935,
+   "boxes": 431419,
+   "min": 20,
+   "p5": 105,
+   "median": 137,
+   "p95": 220,
+   "max": 533,
+   "mean": 147.0
+  }
+ },
+ "disk_gb": 4.8,
+ "disk_note": "du -sk of the whole local copy (images, annotations, any extras)"
+}

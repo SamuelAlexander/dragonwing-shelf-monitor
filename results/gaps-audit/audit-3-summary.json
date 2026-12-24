@@ -1,0 +1,59 @@
+{
+ "second rater": {
+  "table": {
+   "kept": {
+    "Y": 27,
+    "N": 18,
+    "?": 3
+   },
+   "rejected": {
+    "Y": 3,
+    "N": 20,
+    "?": 1
+   }
+  },
+  "precision_of_kept": 0.6,
+  "empty_share_of_rejected": 0.13
+ },
+ "first rater": {
+  "table": {
+   "kept": {
+    "Y": 26,
+    "N": 17,
+    "?": 5
+   },
+   "rejected": {
+    "Y": 5,
+    "N": 17,
+    "?": 2
+   }
+  },
+  "precision_of_kept": 0.605,
+  "empty_share_of_rejected": 0.227
+ },
+ "agreement_on_tiles_both_judged": "58/63",
+ "cohen_kappa": 0.84,
+ "disagreements": [
+  42,
+  49,
+  56,
+  58,
+  67
+ ],
+ "consensus_both_agree": {
+  "table": {
+   "kept": {
+    "Y": 25,
+    "N": 15,
+    "?": 8
+   },
+   "rejected": {
+    "Y": 2,
+    "N": 16,
+    "?": 6
+   }
+  },
+  "precision_of_kept": 0.625,
+  "empty_share_of_rejected": 0.111
+ }
+}

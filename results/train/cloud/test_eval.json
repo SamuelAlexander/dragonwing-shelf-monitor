@@ -1,0 +1,25 @@
+{
+ "split": "test",
+ "ckpt": "results/train/cloud/best.pth",
+ "epoch": 39,
+ "size": 640,
+ "AP": 0.5477388476485826,
+ "AP50": 0.8951751734903002,
+ "AP75": 0.6124029434485122,
+ "max_dets": 300,
+ "conf": 0.05,
+ "nms": 0.5,
+ "device": "cuda",
+ "seconds": 884.9,
+ "argv": [
+  "scripts/eval_det.py",
+  "--data",
+  "/workspace/sku110k",
+  "--ckpt",
+  "results/train/cloud/best.pth",
+  "--split",
+  "test",
+  "--out",
+  "results/train/cloud/test_eval.json"
+ ]
+}

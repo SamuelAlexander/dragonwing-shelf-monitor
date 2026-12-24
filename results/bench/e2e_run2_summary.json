@@ -1,0 +1,32 @@
+{
+ "video": "clips/shelves6.mp4",
+ "model": "models/shelf_yolox_s_cloud_w8a8.tflite",
+ "backend": "npu (QNN HTP, default perf mode)",
+ "frames": 720,
+ "unpaired": 0,
+ "size": [
+  1440,
+  1080
+ ],
+ "pipeline_wall_s": 13.037,
+ "end_to_end_fps": 55.23,
+ "python_ms_per_frame": 9.98,
+ "events": 33,
+ "mqtt_failed": null,
+ "gap_tracks": 61,
+ "caps": {
+  "pix": "video/x-raw, width=(int)960, height=(int)720, framerate=(fraction)30/1, pixel-aspect-ratio=(fraction)1/1, interlace-mode=(string)progressive, format=(string)BGR",
+  "raw": "neural-network/tensors, type=(string)FLOAT32, dimensions=(int)< < (int)1, (int)6400, (int)4 >, < (int)1, (int)1600, (int)4 >, < (int)1, (int)400, (int)4 >, < (int)1, (int)6400 >, < (int)1, (int)1600 >, < (int)1, (int)400 > >, rate=(fraction)30/1"
+ },
+ "argv": [
+  "scripts/shelf_frames.py",
+  "clips/shelves6.mp4",
+  "rerun/e2e_run2.jsonl",
+  "--model",
+  "models/shelf_yolox_s_cloud_w8a8.tflite",
+  "--events",
+  "/tmp/shelf-ev-2",
+  "--cut-every",
+  "120"
+ ]
+}

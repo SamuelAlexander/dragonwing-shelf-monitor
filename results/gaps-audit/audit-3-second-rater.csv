@@ -1,0 +1,73 @@
+idx,verdict,reason
+0,N,dark water bottles in slot
+1,Y,"empty shelf, pegboard holes"
+2,N,"stacked cans, box edge"
+3,Y,empty shelf floor
+4,N,hanging product display
+5,N,cans in rack
+6,N,hanging toothpaste packs
+7,N,"fridge door frame, blurry"
+8,N,toothbrush packs
+9,N,dark drink cartons
+10,Y,dark empty shelf space
+11,N,wrapped stacked cans
+12,Y,empty shelf floor and back
+13,Y,empty shelf floor
+14,N,pillar
+15,Y,dark empty slot
+16,Y,empty shelf floor
+17,Y,empty clear dispenser tray
+18,N,dark coffee bag
+19,N,hanging decoration
+20,Y,dark empty slot
+21,Y,dark empty slot between bottles
+22,Y,"pegboard back, empty"
+23,?,dark; maybe black product set back
+24,N,fridge door frame
+25,Y,dark empty slot
+26,Y,"pegboard holes, empty"
+27,Y,empty shelf
+28,N,dark package and hanging sign
+29,N,green bottles
+30,Y,bare back wall between cans
+31,Y,dark empty slot
+32,N,hanging sign strip
+33,Y,empty shelf floor
+34,Y,empty pusher
+35,N,fridge door frame
+36,N,hanging decoration
+37,N,black boxes
+38,?,glare on fridge glass
+39,N,candles in tray
+40,N,hanging textiles
+41,N,pillar
+42,N,fridge door frame
+43,N,fridge door frame
+44,Y,"back wall visible, no product"
+45,Y,bare pegboard
+46,Y,empty shelf floor
+47,Y,empty cardboard tray
+48,Y,empty pusher
+49,N,shelf end and wall
+50,?,dark behind fridge glass
+51,N,hanging toothbrushes
+52,N,fridge frame pillar
+53,N,"fridge door frame, blurry"
+54,Y,empty tray
+55,?,dark gap or tray junction
+56,N,small product in slot
+57,N,dark toothbrush pack
+58,Y,empty front of tray
+59,N,small box in slot
+60,Y,empty shelf floor
+61,Y,"bare shelf and wall, blurry"
+62,N,fridge door frame
+63,Y,empty pusher
+64,Y,bare pegboard
+65,N,"narrow gap, box behind"
+66,N,dark purple bottle
+67,N,black deodorant
+68,N,products in wire basket
+69,N,fridge door frame
+70,N,soda carton
+71,Y,empty shelf floor

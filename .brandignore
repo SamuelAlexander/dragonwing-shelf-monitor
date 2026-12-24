@@ -1,0 +1,16 @@
+# Never published: working files and evidence (check-brand skips these).
+# Alert snapshots the board writes and attaches to MQTT events: evidence, left as captured.
+results/events-cloud/snapshots/
+results/events/
+results/bench/events_pinned/
+# Check sheets for the raters.
+results/gaps-audit/audit-3-sheets/
+# The diagram's working source and its assets (scripts/render_diagram.py writes them).
+images/src/
+# Waived: the one solid chip per frame is ours; the second is red packaging on the shelf.
+images/hero.gif  rule:extra-chips  # red products on the shelf read as a chip, only one alert chip is drawn
+# Waived: the bars are the data. Amber and red time bars show which frames had the gap and when the alert fired.
+images/hold.gif  rule:state-fill  # the time bar: one mark a frame in the state's color
+images/npu-cpu.gif  rule:copper-fill  # the winning bar of the race, copper as in the brand's charts
+# Waived: products on the shelf, not our marks.
+images/views.gif  rule:state-fill  # green packs on the shelf read as a filled state

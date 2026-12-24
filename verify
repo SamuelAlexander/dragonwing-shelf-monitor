@@ -1,0 +1,22 @@
+#!/bin/bash
+# ./verify: the project's pass/fail check. Run from the repo root before every handover.
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=.venv/bin/python
+$PY tests/test_alerts.py
+$PY tests/test_shelf.py
+# The board run's NPU boxes against the float model's: at least 95% must match.
+for f in results/npu/cloud_diff.json; do
+  if [ -f $f ]; then
+    $PY -c "import json,sys; d=json.load(open('$f')); print('npu match ($f)', d['match_rate']); sys.exit(d['match_rate'] < 0.95)"
+  fi
+done
+# The author's own checks (prose style, number sources, brand mark): skipped where the tools
+# are not installed, so a reader's ./verify runs the tests only.
+if [ -x ~/Projects/studio/bin/check-prose ]; then $PY ~/Projects/studio/bin/check-prose README.md; fi
+# Every number a reader sees traces to a file (results/claims.tsv).
+if command -v check-claims >/dev/null; then check-claims | tail -1; fi
+# Every published image and video carries the corner mark and follows the v4 brand (strict:
+# a FLAG fails too; working files: .brandignore).
+if command -v check-brand >/dev/null; then check-brand --strict images media results | tail -1; fi
+echo "verify: ok"

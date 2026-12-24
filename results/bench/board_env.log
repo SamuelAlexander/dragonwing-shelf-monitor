@@ -1,0 +1,5 @@
+2026-12-24T06:00:16Z
+6.8.0-1093-qcom
+idle: hottest zone 48700 mC, load 0.08 0.13 0.46
+after: hottest zone 55400 mC
+rerun of the end-to-end runs, 2026-12-24T06:27:20Z: idle, hottest zone 47900 mC; governor performance on every core, schedutil afterwards

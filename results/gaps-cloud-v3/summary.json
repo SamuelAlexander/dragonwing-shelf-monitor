@@ -1,0 +1,26 @@
+{
+ "images": 2935,
+ "ref_gaps": 13854,
+ "found_gaps": 12524,
+ "matched": 7738,
+ "recall": 0.5585,
+ "precision": 0.6179,
+ "iou": 0.3,
+ "min_slots": 0.8,
+ "det": "results/det/test_cloud_float.json",
+ "argv": [
+  "scripts/eval_gaps.py",
+  "--det",
+  "results/det/test_cloud_float.json",
+  "--out",
+  "results/gaps-cloud-v3"
+ ],
+ "after_emptiness_check": {
+  "empty_thr": 0.047,
+  "ref_gaps": 6475,
+  "found_gaps": 6339,
+  "matched": 4181,
+  "recall": 0.6457,
+  "precision": 0.6596
+ }
+}

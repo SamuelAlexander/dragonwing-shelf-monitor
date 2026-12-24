@@ -1,0 +1,343 @@
+{
+ "frames": 40,
+ "frames_only_in_cpu": 0,
+ "frames_only_in_npu": 0,
+ "iou": 0.5,
+ "cpu_boxes": 4192,
+ "npu_boxes": 4657,
+ "matched": 4143,
+ "match_rate": 0.9883,
+ "npu_matched_share": 0.8896,
+ "max_boxes_in_a_frame_npu": 251,
+ "mean_iou_of_matches": 0.8036,
+ "mean_abs_score_diff": 0.0152,
+ "per_frame": [
+  {
+   "frame": 0,
+   "cpu_boxes": 87,
+   "npu_boxes": 93,
+   "matched": 87,
+   "cpu_gaps": 1,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 1,
+   "cpu_boxes": 87,
+   "npu_boxes": 93,
+   "matched": 87,
+   "cpu_gaps": 2,
+   "npu_gaps": 0
+  },
+  {
+   "frame": 2,
+   "cpu_boxes": 98,
+   "npu_boxes": 104,
+   "matched": 97,
+   "cpu_gaps": 0,
+   "npu_gaps": 0
+  },
+  {
+   "frame": 3,
+   "cpu_boxes": 98,
+   "npu_boxes": 104,
+   "matched": 97,
+   "cpu_gaps": 0,
+   "npu_gaps": 0
+  },
+  {
+   "frame": 4,
+   "cpu_boxes": 106,
+   "npu_boxes": 122,
+   "matched": 105,
+   "cpu_gaps": 0,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 5,
+   "cpu_boxes": 105,
+   "npu_boxes": 119,
+   "matched": 102,
+   "cpu_gaps": 0,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 6,
+   "cpu_boxes": 152,
+   "npu_boxes": 162,
+   "matched": 151,
+   "cpu_gaps": 1,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 7,
+   "cpu_boxes": 153,
+   "npu_boxes": 161,
+   "matched": 152,
+   "cpu_gaps": 1,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 8,
+   "cpu_boxes": 88,
+   "npu_boxes": 93,
+   "matched": 88,
+   "cpu_gaps": 2,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 9,
+   "cpu_boxes": 88,
+   "npu_boxes": 97,
+   "matched": 87,
+   "cpu_gaps": 3,
+   "npu_gaps": 0
+  },
+  {
+   "frame": 10,
+   "cpu_boxes": 114,
+   "npu_boxes": 120,
+   "matched": 114,
+   "cpu_gaps": 1,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 11,
+   "cpu_boxes": 114,
+   "npu_boxes": 120,
+   "matched": 114,
+   "cpu_gaps": 1,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 12,
+   "cpu_boxes": 81,
+   "npu_boxes": 87,
+   "matched": 81,
+   "cpu_gaps": 2,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 13,
+   "cpu_boxes": 81,
+   "npu_boxes": 86,
+   "matched": 81,
+   "cpu_gaps": 2,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 14,
+   "cpu_boxes": 105,
+   "npu_boxes": 123,
+   "matched": 105,
+   "cpu_gaps": 2,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 15,
+   "cpu_boxes": 106,
+   "npu_boxes": 123,
+   "matched": 105,
+   "cpu_gaps": 2,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 16,
+   "cpu_boxes": 203,
+   "npu_boxes": 251,
+   "matched": 201,
+   "cpu_gaps": 1,
+   "npu_gaps": 1
+  },
+  {
+   "frame": 17,
+   "cpu_boxes": 203,
+   "npu_boxes": 246,
+   "matched": 201,
+   "cpu_gaps": 1,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 18,
+   "cpu_boxes": 20,
+   "npu_boxes": 23,
+   "matched": 20,
+   "cpu_gaps": 0,
+   "npu_gaps": 0
+  },
+  {
+   "frame": 19,
+   "cpu_boxes": 22,
+   "npu_boxes": 29,
+   "matched": 20,
+   "cpu_gaps": 0,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 20,
+   "cpu_boxes": 132,
+   "npu_boxes": 140,
+   "matched": 126,
+   "cpu_gaps": 6,
+   "npu_gaps": 6
+  },
+  {
+   "frame": 21,
+   "cpu_boxes": 133,
+   "npu_boxes": 151,
+   "matched": 129,
+   "cpu_gaps": 4,
+   "npu_gaps": 4
+  },
+  {
+   "frame": 22,
+   "cpu_boxes": 113,
+   "npu_boxes": 142,
+   "matched": 112,
+   "cpu_gaps": 3,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 23,
+   "cpu_boxes": 115,
+   "npu_boxes": 137,
+   "matched": 113,
+   "cpu_gaps": 3,
+   "npu_gaps": 4
+  },
+  {
+   "frame": 24,
+   "cpu_boxes": 86,
+   "npu_boxes": 93,
+   "matched": 86,
+   "cpu_gaps": 6,
+   "npu_gaps": 5
+  },
+  {
+   "frame": 25,
+   "cpu_boxes": 86,
+   "npu_boxes": 91,
+   "matched": 86,
+   "cpu_gaps": 6,
+   "npu_gaps": 5
+  },
+  {
+   "frame": 26,
+   "cpu_boxes": 77,
+   "npu_boxes": 80,
+   "matched": 77,
+   "cpu_gaps": 2,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 27,
+   "cpu_boxes": 78,
+   "npu_boxes": 82,
+   "matched": 78,
+   "cpu_gaps": 2,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 28,
+   "cpu_boxes": 124,
+   "npu_boxes": 130,
+   "matched": 124,
+   "cpu_gaps": 5,
+   "npu_gaps": 7
+  },
+  {
+   "frame": 29,
+   "cpu_boxes": 123,
+   "npu_boxes": 136,
+   "matched": 123,
+   "cpu_gaps": 6,
+   "npu_gaps": 6
+  },
+  {
+   "frame": 30,
+   "cpu_boxes": 110,
+   "npu_boxes": 120,
+   "matched": 108,
+   "cpu_gaps": 2,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 31,
+   "cpu_boxes": 111,
+   "npu_boxes": 117,
+   "matched": 107,
+   "cpu_gaps": 3,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 32,
+   "cpu_boxes": 83,
+   "npu_boxes": 87,
+   "matched": 83,
+   "cpu_gaps": 3,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 33,
+   "cpu_boxes": 83,
+   "npu_boxes": 89,
+   "matched": 82,
+   "cpu_gaps": 3,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 34,
+   "cpu_boxes": 131,
+   "npu_boxes": 158,
+   "matched": 126,
+   "cpu_gaps": 6,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 35,
+   "cpu_boxes": 130,
+   "npu_boxes": 159,
+   "matched": 127,
+   "cpu_gaps": 6,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 36,
+   "cpu_boxes": 80,
+   "npu_boxes": 80,
+   "matched": 79,
+   "cpu_gaps": 3,
+   "npu_gaps": 3
+  },
+  {
+   "frame": 37,
+   "cpu_boxes": 80,
+   "npu_boxes": 80,
+   "matched": 79,
+   "cpu_gaps": 3,
+   "npu_gaps": 2
+  },
+  {
+   "frame": 38,
+   "cpu_boxes": 103,
+   "npu_boxes": 114,
+   "matched": 100,
+   "cpu_gaps": 5,
+   "npu_gaps": 4
+  },
+  {
+   "frame": 39,
+   "cpu_boxes": 103,
+   "npu_boxes": 115,
+   "matched": 103,
+   "cpu_gaps": 5,
+   "npu_gaps": 5
+  }
+ ],
+ "argv": [
+  "scripts/compare_npu.py",
+  "results/npu/test20_cloud_mac_cpu_float.jsonl",
+  "results/npu/test20_cloud_npu.jsonl",
+  "--out",
+  "results/npu/cloud_diff.json"
+ ]
+}

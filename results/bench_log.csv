@@ -1,0 +1,16 @@
+date,label,backend,perf_mode,threads,model,governor,runs,load_ms,first_invoke_ms,mean_ms,p50_ms,p90_ms,image,detections
+2026-12-24T06:01:08+00:00,r1-npu-w8a8-default,htp,default,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1129,18.7,18.07,18.10,18.77,test_1217.jpg,144
+2026-12-24T06:01:10+00:00,r1-npu-w8a8-1,htp,1,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1117,11.7,11.96,11.96,12.13,test_1217.jpg,144
+2026-12-24T06:01:12+00:00,r1-npu-w8a8-2,htp,2,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1103,10.2,10.95,10.92,11.11,test_1217.jpg,144
+2026-12-24T06:01:19+00:00,r1-cpu-float-8t,cpu,default,8,shelf_yolox_s_cloud_float.tflite,performance,50,91,138.7,121.84,120.80,125.46,test_1217.jpg,138
+2026-12-24T06:01:21+00:00,r1-cpu-w8a8-8t,cpu,default,8,shelf_yolox_s_cloud_w8a8.tflite,performance,50,55,45.6,35.28,35.23,35.72,test_1217.jpg,142
+2026-12-24T06:01:24+00:00,r2-npu-w8a8-default,htp,default,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1123,17.0,17.42,17.41,17.79,test_1217.jpg,144
+2026-12-24T06:01:26+00:00,r2-npu-w8a8-1,htp,1,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1114,11.0,11.97,11.98,12.11,test_1217.jpg,144
+2026-12-24T06:01:28+00:00,r2-npu-w8a8-2,htp,2,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1091,10.0,10.93,10.91,11.08,test_1217.jpg,144
+2026-12-24T06:01:35+00:00,r2-cpu-float-8t,cpu,default,8,shelf_yolox_s_cloud_float.tflite,performance,50,88,146.1,120.62,120.03,122.45,test_1217.jpg,138
+2026-12-24T06:01:37+00:00,r2-cpu-w8a8-8t,cpu,default,8,shelf_yolox_s_cloud_w8a8.tflite,performance,50,55,65.8,36.19,35.78,36.51,test_1217.jpg,142
+2026-12-24T06:01:39+00:00,r3-npu-w8a8-default,htp,default,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1136,18.1,17.39,17.41,17.68,test_1217.jpg,144
+2026-12-24T06:01:42+00:00,r3-npu-w8a8-1,htp,1,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1123,11.9,11.95,11.96,12.15,test_1217.jpg,144
+2026-12-24T06:01:44+00:00,r3-npu-w8a8-2,htp,2,,shelf_yolox_s_cloud_w8a8.tflite,performance,50,1099,9.9,10.93,10.95,11.07,test_1217.jpg,144
+2026-12-24T06:01:51+00:00,r3-cpu-float-8t,cpu,default,8,shelf_yolox_s_cloud_float.tflite,performance,50,101,137.6,122.35,121.34,128.23,test_1217.jpg,138
+2026-12-24T06:01:53+00:00,r3-cpu-w8a8-8t,cpu,default,8,shelf_yolox_s_cloud_w8a8.tflite,performance,50,54,52.9,35.50,35.27,36.18,test_1217.jpg,142

@@ -1,0 +1,36 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+media/
+notes-research.md
+# weights and compiled models ship as release assets
+*.pth
+*.tflite
+*.onnx
+*.mp4
+results/**/shelves6_*.jsonl
+results/**/snapshots/
+results/train/watchdog.log
+results/train/mac-subset/train.log
+results/train/cloud/*.pth
+results/train/cloud/test_eval_dets.json
+results/det/*.json
+# the diagram's HTML and assets, written by scripts/render_diagram.py
+images/src/
+models/
+results/bench/e2e_run*.jsonl

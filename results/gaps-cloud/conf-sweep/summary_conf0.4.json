@@ -1,0 +1,20 @@
+{
+ "images": 2935,
+ "ref_gaps": 15101,
+ "found_gaps": 14606,
+ "matched": 8363,
+ "recall": 0.5538,
+ "precision": 0.5726,
+ "iou": 0.3,
+ "min_slots": 0.8,
+ "det": "out/det_c0.4.json",
+ "argv": [
+  "scripts/eval_gaps.py",
+  "--det",
+  "out/det_c0.4.json",
+  "--empty-thr",
+  "0",
+  "--out",
+  "out/gaps_c0.4"
+ ]
+}

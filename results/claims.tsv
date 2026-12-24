@@ -1,0 +1,77 @@
+id	claim	kind	source	match	how
+boxes_median	137 boxes	measured	results/dataset/stats.json	"median": 137	scripts/dataset_stats.py, test split
+min_slots	0.8	config	scripts/shelf.py	min_slots=0.8	find_gaps default
+disk_need	6 GB	estimate	-	-	4.8 GB dataset copy (results/dataset/stats.json) plus the venv and models
+tarball	12.2 GB	external	https://trax-geometry.s3.amazonaws.com/cvpr_challenge/SKU110K_fixed.tar.gz	-	Content-Length of the S3 object, read 2026-12-10
+max_side	1280 pixels	config	scripts/fetch_sku110k.py	MAX_SIDE = 1280	the resize in the fetch script
+disk_copy	5 GB	measured	results/dataset/stats.json	"disk_gb": 4.8	du -sk of ~/Datasets/sku110k
+view_angle_lo	10 degrees	estimate	-	-	judged from the 15 photos of results/rows-check/README.md
+view_angle_hi	15 degrees	estimate	-	-	judged from the 15 photos of results/rows-check/README.md
+pp_cap	50 detections	estimate	-	-	gst-inspect-1.0 qtimlpostprocess on the IQ-9075: results property, maximum 50 (2026-12-09); re-check with the board on
+empty_thr	0.047	config	scripts/shelf_frames.py	default=0.047	the emptiness threshold, from audit 1 (results/gaps-audit/edge_check.json)
+audit2_empty_before	20 of 20	measured	results/gaps-audit/edge_check.json	"empty": 20	judged empty, all kept before the check
+audit2_empty_after	14 of 20	derived	-	-	kept_empty 14 of empty 20 in results/gaps-audit/edge_check.json (audit2_heldout)
+audit2_not_before	25 of 25	measured	results/gaps-audit/edge_check.json	"not_empty": 25	judged not empty, all kept before the check
+audit2_not_after	4 of 25	derived	-	-	kept_not_empty 4 of not_empty 25 in results/gaps-audit/edge_check.json (audit2_heldout)
+audit2_prec_before	0.44	measured	results/gaps-audit/edge_check.json	"precision_before": 0.444	share of kept gaps that are empty
+audit2_prec_after	0.78	measured	results/gaps-audit/edge_check.json	"precision_after": 0.778	share of kept gaps that are empty
+npu_burst	10.93 ms	measured	results/bench_log.csv	10.93,10.95,11.07	bench.py, perf mode 2 (burst), governor pinned, 50 runs, mean; the middle of three rounds (10.93 to 10.95)
+e2e_fps	55.2 FPS	measured	results/npu/shelves6_cloud_npu_summary.json	"end_to_end_fps": 55.2	shelf_frames.py on the board, shelves6.mp4, 720 frames; three runs gave 55.20, 55.23 and 55.23 (results/bench/)
+npu_match	98.8%	derived	-	-	match_rate 0.9883 in results/npu/cloud_diff.json (compare_npu.py, test20, IoU 0.5)
+ap50	0.895	measured	results/train/cloud/test_eval.json	"AP50": 0.89517	eval_det.py, SKU-110K test split, maxDets 300
+iter_4090	0.75 s	measured	results/train/cloud/train.log	0.75s/it	train.py on an RTX 4090, batch 32 (most common iteration time in the log)
+train_hours	2.1 hours	derived	-	-	10,240 iterations x 0.75 s (results/train/cloud/train.log)
+stream_min	30 minutes	estimate	-	-	streaming SKU-110K onto the pod, from the pod's timing (results/train/cloud/README.md)
+iter_mac	4.9 s	measured	results/train/mac-subset.log	4.88s/it	train.py on an M1 Pro (MPS), batch 4, mean of the first 100 iterations, other jobs running
+val_ep24	0.864	measured	results/train/cloud/val_log.csv	24,0.5283,0.8637	validation AP50 at epoch 24
+test_ap	0.548	measured	results/train/cloud/test_eval.json	"AP": 0.54773	eval_det.py, test split
+max_dets	300 detections	measured	results/train/cloud/test_eval.json	"max_dets": 300	the evaluation's detection limit
+diff_iou	0.5	config	scripts/compare_npu.py	default=0.5	box matching threshold
+hold_s	2 seconds	config	scripts/shelf_frames.py	default=2.0	--hold, seconds a gap must persist before it alerts
+bench_runs	50 runs	measured	results/bench_log.csv	performance,50	bench.py timed runs per row
+npu_default	17.42 ms	measured	results/bench_log.csv	17.42,17.41,17.79	bench.py, delegate default, mean; middle of three rounds (17.39 to 18.07)
+cpu_threads	8 threads	measured	results/bench_log.csv	cpu-float-8t,cpu,default,8	the CPU baseline's thread count
+clip_frames	720 frames	measured	results/npu/shelves6_cloud_npu_summary.json	"frames": 720	the demo clip on the board
+py_ms	10.0 ms	measured	results/npu/shelves6_cloud_npu_summary.json	"python_ms_per_frame": 10.04	Python time per frame on the board; the two other runs 9.98 and 10.16
+alerts_33	33 alerts	measured	results/npu/shelves6_cloud_npu_summary.json	"events": 33	33 lines in results/events-cloud/mqtt_received.log as well, mqtt_failed 0; the three runs agree
+audit2_unsure	3 of the 48	derived	-	-	3 rows with verdict ? in results/gaps-audit/audit-2.csv
+audit2_cost	6 of the 20	derived	-	-	20 judged empty minus 14 kept, results/gaps-audit/edge_check.json
+bench_warmup	5 warm-up runs	config	scripts/bench.py	default=5	bench.py --warmup
+p2_p50	10.95 ms	measured	results/bench_log.csv	10.93,10.95	perf 2 p50
+p2_p90	11.07 ms	measured	results/bench_log.csv	10.95,11.07	perf 2 p90
+p1_mean	11.96 ms	measured	results/bench_log.csv	11.96,11.96,12.13	perf 1 mean
+p1_p50	11.96 ms	measured	results/bench_log.csv	11.96,11.96	perf 1 p50
+p1_p90	12.13 ms	measured	results/bench_log.csv	11.96,12.13	perf 1 p90
+pd_p50	17.41 ms	measured	results/bench_log.csv	17.42,17.41	default p50
+pd_p90	17.79 ms	measured	results/bench_log.csv	17.41,17.79	default p90
+cf_mean	121.84 ms	measured	results/bench_log.csv	121.84,120.80,125.46	cpu float mean
+cf_p50	120.80 ms	measured	results/bench_log.csv	121.84,120.80	cpu float p50
+cf_p90	125.46 ms	measured	results/bench_log.csv	120.80,125.46	cpu float p90
+cw_mean	35.50 ms	measured	results/bench_log.csv	35.50,35.27,36.18	cpu w8a8 mean
+cw_p50	35.27 ms	measured	results/bench_log.csv	35.50,35.27	cpu w8a8 p50
+cw_p90	36.18 ms	measured	results/bench_log.csv	35.27,36.18	cpu w8a8 p90
+gaps_real	0.60	derived	-	-	27 of 45 (0.60) and 26 of 43 (0.605) kept gaps judged empty by the two raters, results/gaps-audit/audit-3-summary.json
+flicker	18 of the 120	derived	-	-	frames 360 to 479 of the board log with a kept gap over IoU 0.3 with box 342,353,421,515; drawn by scripts/clips.py hold
+extra_boxes	11%	derived	-	-	npu_matched_share 0.8896 in results/npu/cloud_diff.json: 514 of 4,657 NPU boxes have no float box at IoU 0.5
+gap_r_all	0.56	measured	results/gaps-cloud-v3/summary.json	"recall": 0.5585	eval_gaps.py, 2,935 test photos, IoU 0.3
+gap_p_all	0.62	measured	results/gaps-cloud-v3/summary.json	"precision": 0.6179	same run
+gap_r_chk	0.65	measured	results/gaps-cloud-v3/summary.json	"recall": 0.6457	same run, after the emptiness check
+gap_p_chk	0.66	measured	results/gaps-cloud-v3/summary.json	"precision": 0.6596	same run, after the emptiness check
+old_alerts	53 alerts	derived	-	-	the same board run on 2026-12-24 05:37 UTC with the tracker that also matched the row number (log not in the repo)
+clip_len	24-second	derived	-	-	720 frames at 30 FPS (results/npu/shelves6_cloud_npu_summary.json)
+clip_seg	120 frames	derived	-	-	720 frames over six photos (results/npu/shelves6_cloud_npu_summary.json)
+gap_iou	0.3	config	scripts/eval_gaps.py	0.3	one-to-one match threshold for gaps
+conf_lo	0.2	derived	-	-	the lowest value of the confidence sweep, results/gaps-cloud/conf-sweep/summary_conf0.2.json
+container_disk	5 GB	estimate	-	-	free disk for the QIM SDK 2.1 image, about 4 GB unpacked
+raters_agree	58 of the 63	derived	-	-	agreement_on_tiles_both_judged in results/gaps-audit/audit-3-summary.json
+eight_boxes	105 boxes	derived	-	-	frame 14 of results/npu/test20_cloud_mac_cpu_float.jsonl; scripts/clips.py eightbit counts them
+model_mb	81 MB	derived	-	-	35,907,504 + 9,360,304 + 35,986,848 bytes: the release's float TFLite, w8a8 TFLite and checkpoint
+gif_max	10 s	estimate	-	-	longest README GIF, from the clip lengths scripts/clips.py prints
+edge_miss	0.050	derived	-	-	edge density of the dark slot beside the New England Coffee on test_760, scripts/shelf.py edge_density on the hand-drawn boxes
+sweep_r_lo	0.52	measured	results/gaps-cloud/conf-sweep/summary_conf0.2.json	"recall": 0.5235	eval_gaps.py at confidence 0.2, earlier row rule, no emptiness check
+sweep_r_hi	0.55	measured	results/gaps-cloud/conf-sweep/summary_conf0.4.json	"recall": 0.5538	same at 0.4, the highest of the four
+sweep_p_hi	0.59	measured	results/gaps-cloud/conf-sweep/summary_conf0.2.json	"precision": 0.5927	same at 0.2 (0.5975 at 0.3)
+sweep_p_lo	0.53	measured	results/gaps-cloud/conf-sweep/summary_conf0.5.json	"precision": 0.5286	same at 0.5
+val_ep4	0.827	measured	results/train/cloud/val_log.csv	4,0.4790,0.8274	validation AP50 after 5 epochs
+val_ep39	0.865	measured	results/train/cloud/val_log.csv	39,0.5303,0.8649	validation AP50 after 40 epochs
+sweep_p_top	0.60	measured	results/gaps-cloud/conf-sweep/summary_conf0.3.json	"precision": 0.5975	same at 0.3, the highest precision of the four
