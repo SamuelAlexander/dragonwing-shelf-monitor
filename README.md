@@ -36,10 +36,10 @@ On the board, IMSDK decodes the video, resizes it and runs the detector on the N
 |---|---|
 | **IMSDK** | Qualcomm's Intelligent Multimedia SDK: GStreamer plugins that keep decode, pre-processing, NPU inference and encode on the board's dedicated hardware. |
 | **Gap** | A stretch of a shelf row with no product, at least 0.8 of a neighboring product's width. |
-| **Facing** | One product position on the shelf front, as a planogram counts it. |
-| **Planogram** | The shelf's plan: which product goes in which row and position. Here, a per-row strip of facings and gaps drawn from one image. |
+| **Facing** | A product position on the shelf front, as a planogram counts it. |
+| **Planogram** | The shelf's plan: which product goes in which row and position. Here, a per-row strip of facings and gaps drawn from a photo. |
 | **w8a8** | 8-bit weights and activations: the quantized model the NPU runs. |
-| **SKU-110K** | A dataset of 11,743 supermarket shelf photos with every product boxed (one class). |
+| **SKU-110K** | A dataset of 11,743 supermarket shelf photos with every product boxed, all under the same label. |
 
 ## What you need
 
@@ -346,7 +346,7 @@ Three more shelves from the demo clip, with the boxes and gaps the board logged.
 |---|---|---|
 | SKU-110K test split | AP50 0.895 | float checkpoint `best.pth` on the rented GPU, 2,935 photos, up to 300 detections each |
 | w8a8 on the NPU against float on the CPU | 98.8% of boxes matched | 20 test photos, IoU 0.5 |
-| Most boxes in one frame | 251 | the same 20 photos on the NPU, no cap in the pipeline |
+| Most boxes in a frame | 251 | the same 20 photos on the NPU, no cap in the pipeline |
 
 ### Speed on the board
 
@@ -368,7 +368,7 @@ The whole pipeline on the demo clip, NPU at the delegate's default mode, CPU gov
 |---|---|---|
 | End to end | 55.2 FPS | 720 frames, 1440 x 1080 H.264 |
 | Python's mean time a frame | 10.0 ms | box decoding, rows, gaps, emptiness check, alerts |
-| Alerts | 33 alerts, one for each gap that stayed | `--hold 2 --cut-every 120`; all 33 reached the MQTT broker on the board |
+| Alerts | 33 alerts for gaps that stayed | `--hold 2 --cut-every 120`; all 33 reached the MQTT broker on the board |
 
 The NPU's 17.42 ms sets the pace here; the Python part runs beside it and finishes earlier. `results/bench/README.md` has the details. The inference rows come from `scripts/board_cloud_slot.sh`; after a fix to the alert timer I repeated the end-to-end runs by hand, governor pinned again. That script is for my own set-up: to use it, set `BOARD` and `BOARD_DIR`, and give the board a Python environment in `venv/` with the QNN delegate, both clips and `clips/test_1217.jpg`.
 

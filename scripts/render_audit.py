@@ -51,7 +51,7 @@ def main():
             ax.text(0.348, y - 0.13, f"{kept} of {n} kept", ha="right", fontsize=C.px(34), **text)
         ax.set_xlabel(f"Share of edge pixels in the gap (limit {thr})", fontsize=C.px(30), color=C.hexc(T.TEXT_2), labelpad=C.px(14))
 
-    C.chart(a.out, "Empty slots look plain", "The 45 gaps the blind audit could judge, one dot each",
+    C.chart(a.out, "Empty slots look plain", "Each dot is a gap the blind audit could judge, 45 in all",
             ["Edge density of gaps in SKU-110K test photos"], plot, seed=LK.SEED, left=10)
     print("wrote", a.out)
 
